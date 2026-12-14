@@ -51,4 +51,3 @@ const LandingIntro = () => {
 };
 
 export default LandingIntro;
-

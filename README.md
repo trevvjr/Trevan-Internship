@@ -51,4 +51,3 @@ I am an Information Technology student at Florida State College at Jacksonville 
 
 I am developing my skills in JavaScript, HTML, CSS, React, responsive web development, API integration, debugging, and modern front-end development. I enjoy building interactive applications, solving development challenges, and continuing to improve the user experience through code.
 
-
