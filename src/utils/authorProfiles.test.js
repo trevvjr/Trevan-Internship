@@ -22,3 +22,4 @@ describe('authorProfiles helpers', () => {
 		expect(getAuthorDisplayName({ authorId: 73855012 })).toBe('Author 73855012');
 	});
 });
+

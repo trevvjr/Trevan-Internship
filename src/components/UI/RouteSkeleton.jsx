@@ -175,3 +175,4 @@ const RouteSkeleton = ({ variant = "home" }) => {
 };
 
 export default RouteSkeleton;
+
